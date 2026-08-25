@@ -1,3 +1,6 @@
 [submodule "mainleap-sprint1"]
 	path = mainleap-sprint1
 	url = https://github.com/Neueda-Technologies/leap-sprint1.git
+[submodule "mainleap-sprint2"]
+	path = mainleap-sprint2
+	url = https://github.com/Neueda-Technologies/leap-sprint2.git
